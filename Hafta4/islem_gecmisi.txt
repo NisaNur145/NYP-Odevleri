@@ -1,0 +1,10 @@
+2026-12-15 19:26:36 | Salon Lambası açıldı.
+2026-12-15 19:27:47 | Salon Lambası %70 parlaklığa ayarlandı.
+2026-12-15 19:28:17 | Salon Kliması açıldı.
+2026-12-15 19:28:53 | Salon Kliması 22 dereceye ayarlandı.
+2026-12-15 19:29:18 | Salon Lambası kapatıldı.
+2026-12-15 19:29:25 | Salon Lambası açıldı.
+2026-12-15 19:29:54 | Salon Lambası kapatıldı.
+2026-12-15 19:29:54 | Salon Kliması kapatıldı.
+2026-12-15 19:29:54 | Güvenlik Sistemi açıldı.
+2026-12-15 19:29:54 | Evden Çıkış senaryosu çalıştırıldı.
